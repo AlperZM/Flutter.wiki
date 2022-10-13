@@ -12,5 +12,5 @@ In Dart a variable cannot contain `null`. If you need a `null` you can use `?` m
 ### flutter widgets
 widgets == divs in html,
 rows and columns == rows and columns in HTML(-CSS -Bootstrap),
-row <=> ListTile,
-column <=> ListView 
+* row <=> ListTile,
+* column <=> ListView 
